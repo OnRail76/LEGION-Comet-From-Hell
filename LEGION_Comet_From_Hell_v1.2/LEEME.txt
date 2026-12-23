@@ -1,0 +1,13 @@
+LEGION: COMET FROM HELL v1.2 - Atari 2600, NTSC, 8 KB (F8)
+
+  Para jugar: abre juego/LEGION_Comet_From_Hell_v1.2.bin con Stella y pulsa FIRE.
+
+  juego/          La ROM
+  documentos/     Instrucciones ilustradas (A5), Atlas con GDD y memoria (A4)
+                  y el GDD original
+  caratula/       Caratula completa e ilustracion sin marco
+  capturas/       Pantallas de la ROM
+  fuentes/        Codigo fuente, generadores y pruebas
+  banco_2600.zip  Banco de trabajo actualizado, con Guia_del_banco.pdf
+
+Idea, historia y direccion: Tony C. Ware. Programacion y documentacion: Claude.

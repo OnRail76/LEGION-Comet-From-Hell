@@ -1,0 +1,32 @@
+LEGION: COMET FROM HELL - Atari 2600, NTSC, 8 KB (F8), 1 jugador, joystick
+
+COMO JUGAR
+  Stella: abrir LEGION_Comet_From_Hell_v1.2.bin. FIRE empieza la partida.
+  Joystick         mueve la Comet-09 en 8 direcciones
+  FIRE (toque)     laser, un disparo en pantalla
+  FIRE 2 s         Comet Overdrive, si la barra central ALMA esta llena
+                   (parpadea en rojo). Destruye lo que toca, incluidos los
+                   centinelas. Se recarga con bajas y con el tiempo.
+  COLOR / B-N      tambien lanza el Comet Overdrive
+  Dificultad izq.  B normal; A: doble de disparos y el hielo congela el mando
+  RESET            partida nueva
+  Panel: vidas, alma (debajo, vida del jefe) y numero de acto.
+  4 naves; extra cada 10.000 puntos. Tras Legion empieza otra vuelta mas dura.
+
+PUNTOS
+  Star Demon 100, Void Screamer 200, Sky Eye 300, Acto IV 500, Acto V 400
+  Jefes: 1.000, 2.000, 3.000, 4.000 y 9.000
+
+FUENTES
+  legion.asm            memoria, variables y saltos entre bancos
+  bank0.asm             pantallas, logica y sonido
+  bank1.asm             cuadro de juego (kernel de 2 lineas)
+  text48.asm            texto de 48 pixeles del banco 0
+  tools/gen_gfx.py      sprites y escenarios dibujados en ASCII -> gfx.asm
+  tools/gen_text.py     textos -> text.asm
+  tools/emu.py          arnes en Python sobre el nucleo de Stella parcheado
+  tools/bot.py          jugador automatico
+  tools/partida.py      partida entera con el jugador automatico
+  tools/formas.py       nave y enemigos enteros en todas las posiciones
+  tools/stress.py       prueba de 262 lineas:  STELLA=/ruta/stella_libretro.so python3 tools/stress.py 1 30000
+  Compilar:             DASM=/ruta/dasm ./build.sh
